@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.logo-senai{
+    height: 30px;
+    width: 95px;
+}
+li a{
+    
+    text-decoration: none;
+    color: #0000;
+    font-size: 20px;
+    padding: 25px;
+ }
+
+ul{
+    display: flex; /*ativa a propriedade de alinhamento*/
+    flex-direction: row; /*coloca os elementos na horizontal*/
+}
+
+li{
+list-style: none; /*remove os pontos das lista*/
+}
